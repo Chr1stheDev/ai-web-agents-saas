@@ -1,0 +1,44 @@
+{
+  "name": "ai-web-agents-saas",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Multi-tenant SaaS where AI agents watch websites and deliver leads with screenshot evidence.",
+  "license": "MIT",
+  "type": "module",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "worker": "tsx src/worker.ts",
+    "migrate": "tsx src/db/migrate.ts",
+    "demo": "tsx demo/run-demo.ts",
+    "test": "vitest run",
+    "typecheck": "tsc --noEmit",
+    "demo:sites": "tsx demo/serve-mock-sites.ts"
+  },
+  "dependencies": {
+    "bcryptjs": "^3.0.3",
+    "jose": "^6.3.1",
+    "next": "^15.5.29",
+    "node-html-parser": "^9.0.22",
+    "pg": "^8.23.1",
+    "playwright-core": "^1.66.0",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "server-only": "^0.0.1",
+    "stripe": "^23.3.0"
+  },
+  "devDependencies": {
+    "@types/bcryptjs": "^2.4.6",
+    "@types/node": "^26.6.12",
+    "@types/pg": "^8.23.1",
+    "@types/react": "^19.3.4",
+    "@types/react-dom": "^19.3.0",
+    "tsx": "^4.23.16",
+    "typescript": "5.9",
+    "vitest": "^5.1.2"
+  }
+}
