@@ -12,6 +12,8 @@ A multi-tenant SaaS where AI agents read the web for each customer and deliver l
 
 *The dashboard after three runs: results with their screenshots, unreadable sources, and the cost of every run.*
 
+**Click through it without installing anything:** [read-only copy of a real demo run](https://chr1sthedev.github.io/portfolio/demo/ai-web-agents/), with both customers, every screenshot and the cost of each run.
+
 I built this as a portfolio project modelled on real job posts for AI agent platforms and SaaS products. It is a complete working system with its own tests and an offline demo, not a mock-up. Every company and listing in the demo is invented.
 
 ## What it shows

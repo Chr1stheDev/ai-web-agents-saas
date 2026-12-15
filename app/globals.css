@@ -41,4 +41,10 @@ textarea { min-height: 84px; }
 .alert.info { border-color: rgba(34, 197, 94, 0.5); background: rgba(34, 197, 94, 0.08); }
 .auth { max-width: 860px; margin: 60px auto; }
 code { background: #1c1c2a; padding: 1px 6px; border-radius: 6px; font-size: 13px; }
-@media (max-width: 800px) { .grid4, .two { grid-template-columns: 1fr 1fr; } .result { grid-template-columns: 1fr; } main { padding: 18px; } }
+@media (max-width: 800px) {
+  .grid4, .two { grid-template-columns: 1fr 1fr; } .result { grid-template-columns: 1fr; } main { padding: 18px; }
+  header.top { flex-wrap: wrap; gap: 10px; padding: 14px 18px; } header.top .brand { white-space: nowrap; }
+  header.top nav { flex-wrap: wrap; gap: 8px 14px; width: 100%; }
+  .panel { overflow-x: auto; } table { min-width: 560px; }
+}
+@media (max-width: 520px) { .two { grid-template-columns: 1fr; } }
