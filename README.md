@@ -1,5 +1,7 @@
 # AI Web Agents SaaS
 
+[![CI](https://github.com/Chr1stheDev/ai-web-agents-saas/actions/workflows/ci.yml/badge.svg)](https://github.com/Chr1stheDev/ai-web-agents-saas/actions/workflows/ci.yml)
+
 A multi-tenant SaaS where AI agents read the web for each customer and deliver leads ranked hottest first. Every lead comes with a screenshot of the page and a link to the source. A page that cannot be read is reported as unreadable, with the reason and what the agent actually saw. It is never guessed.
 
 ![Demo: two customers, six local websites, three runs](docs/demo.gif)
